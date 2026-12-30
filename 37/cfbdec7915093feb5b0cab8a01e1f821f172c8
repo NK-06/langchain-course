@@ -1,0 +1,32 @@
+create_indexPinecone.py
+  h_a8fa86f7607132 1-21
+.python-version
+  h_a8fa86f7607132 1
+2_agent_loop_raw_funcationality_calling.py
+  h_a8fa86f7607132 1-178
+ingestionDataPineconeForRAG.py
+  h_a8fa86f7607132 1-33
+1_agent_loop_langchain_tool_calling.py
+  h_a8fa86f7607132 1-105
+SearchingRAGPipeline.py
+  h_a8fa86f7607132 1-111
+main.py
+  h_a8fa86f7607132 1-102
+.gitignore
+  h_a8fa86f7607132 1-225
+pyproject.toml
+  h_a8fa86f7607132 1-24
+uv.lock
+  h_a8fa86f7607132 1-4017
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "37cfbdec7915093feb5b0cab8a01e1f821f172c8",
+  "prompts": {},
+  "humans": {
+    "h_a8fa86f7607132": {
+      "author": "nishantkumar <nishant.kumar@external.telekom.de>"
+    }
+  }
+}
